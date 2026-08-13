@@ -132,6 +132,8 @@ It auto-captures tokens and ids between requests.
 | Method | Path | Role | Description |
 |---|---|---|---|
 | POST | `/api/v1/auth/login` | public | Obtain a JWT |
+| GET | `/api/v1/products?active&page&size` | USER/ADMIN | List products (optional `active` filter) |
+| GET | `/api/v1/products/{id}` | USER/ADMIN | Get a product by id (404 if missing) |
 | POST | `/api/v1/products` | ADMIN | Create a product |
 | POST | `/api/v1/orders` | USER | Create an order |
 | GET | `/api/v1/orders?page&size` | USER | List my orders (newest first, size ≤ 50) |
@@ -232,3 +234,5 @@ src/main/resources/db/migration
 
 See [`FINAL_REPORT.md`](FINAL_REPORT.md) for the transaction/locking/refund design and a
 requirements completion summary.
+
+Link video: https://fptsoftware362-my.sharepoint.com/:f:/g/personal/khoahd19_fpt_com/IgCtXNR9mYFASLslYP3_zNPgAY2B7NatAoZjcxZk9DSJvrA?e=Wnhbky
